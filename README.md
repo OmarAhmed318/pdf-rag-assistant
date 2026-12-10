@@ -4,7 +4,7 @@ Ask questions about any PDF and get answers grounded in its text, with the sourc
 
 **Stack:** Mistral-Nemo-Instruct-2407 · Sentence-Transformers · FAISS · FastAPI · Streamlit · ngrok · Kaggle GPU
 
-<!-- Add a demo screenshot or GIF here: ![Demo](docs/demo.png) -->
+![Streamlit client](docs/app.png)
 
 ## How it works
 
