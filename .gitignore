@@ -1,0 +1,22 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data
+*.pdf
+*.faiss
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
